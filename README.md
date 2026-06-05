@@ -211,7 +211,7 @@ To provide a complete demonstration of the project features and functionality, s
 Developed By
 
 1. Talari Sai Sree  
-2. Gonchala Lakshmi Padmaja  
-3. Challabathula Tulasi  
+2. Challabathula Tulasi 
+3. Gonchala Lakshmi Padmaja 
 
 Department: BCA Data Science
